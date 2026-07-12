@@ -4,6 +4,8 @@
 
 [iscript]
 sf.dc_doeru_endsp = 1
+if (!sf.collectedEndings.includes('10')) sf.collectedEndings = [...sf.collectedEndings, '10'].filter(n => !!n)
+sf.END10 = 1
 $.setStorageFile('DevilConnection_sf', sf)
 [endscript]
 

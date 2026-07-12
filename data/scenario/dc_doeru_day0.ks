@@ -43,7 +43,7 @@
 #？？？
 [_tb_end_text]
 
-[stopbgm time="0" fadeout="false"]
+[stopbgm time="1500" fadeout="true"]
 [flash time="500" effect="fadeIn" color="0x000000"]
 [playse volume="100" time="0" buf="1" storage="ashi.ogg"]
 [wait time="1500"]
