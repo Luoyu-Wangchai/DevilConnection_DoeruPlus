@@ -3,16 +3,6 @@
 	if (window.__DC_DOERU_PLUS) return;
 	window.__DC_DOERU_PLUS = true;
 
-	if (window.DCML && typeof window.DCML.registerEntry === 'function') {
-		window.DCML.registerEntry({
-			id: 'dc_doeru_plus',
-			title: '更多二世多艾露',
-			icon: './data/image/logo.png',
-			desc: '第一周目第0天强制触发二世多艾露的专属剧情，由多艾尔替代库皮亚登场 (剧本原作者Bob69693)',
-			version: 'v1.0.0'
-		});
-	}
-
 	function kag() { return window.TYRANO && window.TYRANO.kag; }
 
 	function armRedirect() {
@@ -25,8 +15,16 @@
 			try {
 				var f = (k.stat && k.stat.f) || {};
 				var sf = (k.variable && k.variable.sf) || {};
+				var scn = (k.stat && k.stat.current_scenario) || '';
+				if (pm && pm.target === '*akuma' && scn.indexOf('scenario_pain') >= 0 &&
+					Number(f.currentLoop) === 1 && (sf.kill | 0) === 0 &&
+					window.__DC_DOERU_ON !== false) {
+					pm.storage = 'dc_doeru_pain.ks';
+					pm.target = '';
+				}
 				if (pm && pm.storage === 'loop_Chapter1.ks' && pm.target === '*loop1' &&
 					Number(f.currentLoop) === 1 && Number(f.day) === 0 && (sf.kill | 0) === 0 &&
+					Number(f.dc_doeru_activated) === 1 &&
 					window.__DC_DOERU_ON !== false) {
 					pm.storage = 'dc_doeru_day0.ks';
 					pm.target = '';

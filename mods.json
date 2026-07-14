@@ -1,8 +1,9 @@
 {
 	"name": "更多二世多艾露",
-	"description": "第一周目第0天强制触发二世多艾露的专属剧情，由多艾尔替代库皮亚登场! (剧本原作者Bob69693)",
-	"version": 102,
-	"displayVersion": "1.0.2",
+	"description": "第一周目连结佩恩时为其装备恶魔之翼，即可激活二世多艾露的专属剧情，由多艾尔替代库皮亚登场! (剧本原作者Bob69693)",
+	"version": 103,
+	"displayVersion": "1.0.3",
+	"icon": "data/image/logo.png",
 	"update": {
 		"source": "github",
 		"repo": "Luoyu-Wangchai/DevilConnection_DoeruPlus"
